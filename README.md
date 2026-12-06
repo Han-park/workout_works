@@ -1,3 +1,6 @@
+> **⚠️ 비활성 레포지토리 (Inactive)**
+> 이 레포지토리는 현재 사용하지 않으며 유지보수되지 않습니다. 마지막 커밋/배포: 2026-04-04.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
